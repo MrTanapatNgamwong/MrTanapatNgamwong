@@ -1,11 +1,10 @@
 <!-- ช่องที่ต้องเติมมี 3 จุด ครอบด้วย ⟪ ⟫ คือ ชื่อ / แนะนำตัว / ติดต่อ ที่เหลือแก้ได้ตามใจ -->
 
-# ⟪ ชื่อของคุณ ⟫
+# ⟪ Tanapat Ngamwong | Patlom ⟫
 
-⟪ แนะนำตัวสั้น ๆ สักหนึ่งถึงสองบรรทัด ⟫
+⟪ สวัสดีครับ ผมเรียน สาขาวิศกรรมคอมพิวเตอร์ เคย แข่งขันทักษะการเขียนโปรแกรม โดยใข้ ภาษา C# ในการสร้าง window application และใช้ SSMS เป็น database สำหรับเก็บข้อมูล และ Power BI ในการแสดงหน้าจอ Dash Board งานปัจจุบันที่ได้ลองเปิดโอกาส คือ เทรนโมเดล AI เพื่อใช้ในการตรวจจับเมล็ดกาแฟ โดยใช้ ภาษา python และ กำลังมีโปรเจคที่เกี่ยวกับ Autonomous Machine⟫
 
-งานเกือบทั้งหมดในนี้มาจากการแข่งขัน ซึ่งแปลว่าของต้องรันได้จริงในวันที่กำหนด
-บนเครื่องที่กรรมการจัดไว้ให้ ไม่ใช่แค่บนเครื่องตัวเอง
+###Activities
 
 ### [EAI_TESA_TOPGUN_2026](https://github.com/MrTanapatNgamwong/EAI_TESA_TOPGUN_2026)
 
@@ -38,6 +37,6 @@ HTML/CSS/JS ล้วน ไม่มี dependency สักตัว เปิ
 
 ---
 
-**ที่ใช้บ่อย** Python (pandas, OpenCV, scikit-learn) · C# (ASP.NET Core, WinForms) · JavaScript · SQL Server · Power BI
+**ทักษะที่เคยเรียนรู้** Python (pandas, OpenCV, scikit-learn) · C# (ASP.NET Core, WinForms) · JavaScript · SQL Server · Power BI
 
-**ติดต่อ** ⟪ อีเมลหรือช่องทางที่อยากให้คนติดต่อ ⟫
+**ติดต่อ** ⟪ GMAIL : mr.tanapat.ngamwong@gmail.com ⟫
