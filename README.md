@@ -4,7 +4,7 @@
 
 ⟪ สวัสดีครับ ผมเรียน สาขาวิศกรรมคอมพิวเตอร์ เคย แข่งขันทักษะการเขียนโปรแกรม โดยใข้ ภาษา C# ในการสร้าง window application และใช้ SSMS เป็น database สำหรับเก็บข้อมูล และ Power BI ในการแสดงหน้าจอ Dash Board งานปัจจุบันที่ได้ลองเปิดโอกาส คือ เทรนโมเดล AI เพื่อใช้ในการตรวจจับเมล็ดกาแฟ โดยใช้ ภาษา python และ กำลังมีโปรเจคที่เกี่ยวกับ Autonomous Machine⟫
 
-###Activities
+### [Activities]
 
 ### [EAI_TESA_TOPGUN_2026](https://github.com/MrTanapatNgamwong/EAI_TESA_TOPGUN_2026)
 
