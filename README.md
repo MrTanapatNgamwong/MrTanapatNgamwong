@@ -31,10 +31,6 @@ HTML/CSS/JS ล้วน ไม่มี dependency สักตัว เปิ
 วิเคราะห์ข้อมูลด้วย pandas และ ARIMA · Web API ด้วย ASP.NET Core
 แอปสำหรับพนักงานด้วย WinForms · dashboard ด้วย Power BI
 
-### [Machine-Learning-Course](https://github.com/MrTanapatNgamwong/Machine-Learning-Course)
-
-งานในวิชา Machine Learning ภาคเรียนที่ 2 ปีการศึกษา 2569
-
 ---
 
 **ทักษะที่เรียนรู้** : Python (pandas, OpenCV, scikit-learn) · C# (ASP.NET Core, WinForms) · JavaScript · SQL Server · Power BI
