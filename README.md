@@ -37,6 +37,6 @@ HTML/CSS/JS ล้วน ไม่มี dependency สักตัว เปิ
 
 ---
 
-**ทักษะที่เคยเรียนรู้** Python (pandas, OpenCV, scikit-learn) · C# (ASP.NET Core, WinForms) · JavaScript · SQL Server · Power BI
+**ทักษะที่เรียนรู้** : Python (pandas, OpenCV, scikit-learn) · C# (ASP.NET Core, WinForms) · JavaScript · SQL Server · Power BI
 
 **ติดต่อ** ⟪ GMAIL : mr.tanapat.ngamwong@gmail.com ⟫
