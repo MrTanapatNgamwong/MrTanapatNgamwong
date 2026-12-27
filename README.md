@@ -14,14 +14,6 @@
 ทางออกคือ export โมเดลเป็น ONNX แล้วรัน inference ด้วย `cv2.dnn` ล้วน ๆ
 วันสุดท้ายเปลี่ยนจากโหวตคลาสทั้งภาพมาเป็นเทรนรายเม็ด IoU ขยับจาก 0.718 เป็น 0.841
 
-### [Ace_Attorney_Meeting_From_PPTX](https://github.com/MrTanapatNgamwong/Ace_Attorney_Meeting_From_PPTX)
-
-สตอรี่บอร์ดใน PowerPoint 107 สไลด์ ที่เอามาทำเป็นเกมว่าความเล่นได้จริงบนเบราว์เซอร์
-มีระบบซักค้าน ยื่นหลักฐาน พลังใจทนาย ครบตามต้นฉบับ
-
-HTML/CSS/JS ล้วน ไม่มี dependency สักตัว เปิดบนมือถือแนวตั้งก็เล่นได้
-
-[เล่นออนไลน์](https://mrtanapatngamwong.github.io/Ace_Attorney_Meeting_From_PPTX/)
 
 ### [worldskills-tp09-practice](https://github.com/MrTanapatNgamwong/worldskills-tp09-practice)
 
